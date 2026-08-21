@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Capacitaciones y conferencias semanales en tecnologías, innovación, inteligencia artificial, redes y desarrollo web.">
+
+    <title>TechCapacita | Conferencias y Capacitaciones Tecnológicas</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos5.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         ENCABEZADO
+    ========================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            <i class="fas fa-laptop-code"></i>
+            <span>Tech<span>Capacita</span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+
+            <a href="#inicio">Inicio</a>
+            <a href="#capacitaciones">Capacitaciones</a>
+            <a href="#agenda">Agenda</a>
+            <a href="#galeria">Galería</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-content">
+
+            <span class="badge">
+                <i class="fas fa-bolt"></i>
+                Formación tecnológica
+            </span>
+
+            <h1>
+                Aprende, innova y
+                <span>transforma</span>
+                tu futuro
+            </h1>
+
+            <p>
+                Participa en nuestras conferencias y capacitaciones
+                semanales sobre tecnología, inteligencia artificial,
+                redes, programación, mantenimiento de equipos y
+                herramientas digitales.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#capacitaciones" class="btn btn-primary">
+                    <i class="fas fa-graduation-cap"></i>
+                    Ver capacitaciones
+                </a>
+
+                <a href="#agenda" class="btn btn-secondary">
+                    <i class="fas fa-calendar"></i>
+                    Ver agenda
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="event-icon">
+                <i class="fas fa-users"></i>
+            </div>
+
+            <h3>Gran comunidad tecnológica</h3>
+
+            <p>
+                Capacitaciones diseñadas para estudiantes,
+                docentes, profesionales y emprendedores.
+            </p>
+
+            <div class="participants">
+
+                <strong id="contador">0</strong>
+
+                <span>participantes capacitados</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ESTADÍSTICAS
+    ========================== -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <i class="fas fa-users"></i>
+
+            <h2 data-target="1000">0</h2>
+
+            <p>Participantes</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <i class="fas fa-chalkboard-teacher"></i>
+
+            <h2 data-target="50">0</h2>
+
+            <p>Capacitaciones</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <i class="fas fa-calendar-week"></i>
+
+            <h2 data-target="52">0</h2>
+
+            <p>Eventos al año</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <i class="fas fa-laptop"></i>
+
+            <h2 data-target="15">0</h2>
+
+            <p>Áreas tecnológicas</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CAPACITACIONES
+    ========================== -->
+
+    <section class="section" id="capacitaciones">
+
+        <div class="section-title">
+
+            <span>Áreas de formación</span>
+
+            <h2>
+                Capacitaciones en
+                <strong>tecnología</strong>
+            </h2>
+
+            <p>
+                Desarrolla nuevas competencias mediante
+                sesiones prácticas y conferencias especializadas.
+            </p>
+
+        </div>
+
+
+        <div class="courses">
+
+            <article class="course-card">
+
+                <div class="course-icon">
+                    <i class="fas fa-robot"></i>
+                </div>
+
+                <h3>Inteligencia Artificial</h3>
+
+                <p>
+                    Aprende herramientas de IA generativa,
+                    automatización y productividad digital.
+                </p>
+
+                <a href="#contacto">
+                    Más información →
+                </a>
+
+            </article>
+
+
+            <article class="course-card">
+
+                <div class="course-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <h3>Desarrollo Web</h3>
+
+                <p>
+                    HTML5, CSS3, JavaScript y creación
+                    de páginas web modernas.
+                </p>
+
+                <a href="#contacto">
+                    Más información →
+                </a>
+
+            </article>
+
+
+            <article class="course-card">
+
+                <div class="course-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+
+                <h3>Redes Informáticas</h3>
+
+                <p>
+                    Aprende fundamentos de redes,
+                    conectividad, configuración y seguridad.
+                </p>
+
+                <a href="#contacto">
+                    Más información →
+                </a>
+
+            </article>
+
+
+            <article class="course-card">
+
+                <div class="course-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+
+                <h3>Mantenimiento de PC</h3>
+
+                <p>
+                    Diagnóstico, mantenimiento preventivo,
+                    reparación y ensamblaje de computadoras.
+                </p>
+
+                <a href="#contacto">
+                    Más información →
+                </a>
+
+            </article>
+
+
+            <article class="course-card">
+
+                <div class="course-icon">
+                    <i class="fas fa-file-excel"></i>
+                </div>
+
+                <h3>Ofimática</h3>
+
+                <p>
+                    Excel, Word, PowerPoint y herramientas
+                    digitales aplicadas al trabajo.
+                </p>
+
+                <a href="#contacto">
+                    Más información →
+                </a>
+
+            </article>
+
+
+            <article class="course-card">
+
+                <div class="course-icon">
+                    <i class="fas fa-shield-halved"></i>
+                </div>
+
+                <h3>Ciberseguridad</h3>
+
+                <p>
+                    Buenas prácticas para proteger información
+                    y dispositivos digitales.
+                </p>
+
+                <a href="#contacto">
+                    Más información →
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         AGENDA SEMANAL
+    ========================== -->
+
+    <section class="agenda-section" id="agenda">
+
+        <div class="section-title">
+
+            <span>Agenda</span>
+
+            <h2>
+                Conferencias
+                <strong>semanales</strong>
+            </h2>
+
+        </div>
+
+
+        <div class="agenda">
+
+            <div class="agenda-item">
+
+                <div class="day">
+                    <strong>LUN</strong>
+                    <span>01</span>
+                </div>
+
+                <div>
+                    <h3>Introducción a la Inteligencia Artificial</h3>
+                    <p>
+                        <i class="far fa-clock"></i>
+                        09:00 a.m. - 11:00 a.m.
+                    </p>
+                </div>
+
+                <button onclick="mostrarEvento('Introducción a la Inteligencia Artificial')">
+                    Participar
+                </button>
+
+            </div>
+
+
+            <div class="agenda-item">
+
+                <div class="day">
+                    <strong>MAR</strong>
+                    <span>02</span>
+                </div>
+
+                <div>
+                    <h3>Desarrollo Web con HTML5 y CSS3</h3>
+                    <p>
+                        <i class="far fa-clock"></i>
+                        10:00 a.m. - 12:00 p.m.
+                    </p>
+                </div>
+
+                <button onclick="mostrarEvento('Desarrollo Web con HTML5 y CSS3')">
+                    Participar
+                </button>
+
+            </div>
+
+
+            <div class="agenda-item">
+
+                <div class="day">
+                    <strong>MIÉ</strong>
+                    <span>03</span>
+                </div>
+
+                <div>
+                    <h3>Redes y conectividad</h3>
+                    <p>
+                        <i class="far fa-clock"></i>
+                        03:00 p.m. - 05:00 p.m.
+                    </p>
+                </div>
+
+                <button onclick="mostrarEvento('Redes y conectividad')">
+                    Participar
+                </button>
+
+            </div>
+
+
+            <div class="agenda-item">
+
+                <div class="day">
+                    <strong>JUE</strong>
+                    <span>04</span>
+                </div>
+
+                <div>
+                    <h3>Mantenimiento y ensamblaje de PC</h3>
+                    <p>
+                        <i class="far fa-clock"></i>
+                        04:00 p.m. - 06:00 p.m.
+                    </p>
+                </div>
+
+                <button onclick="mostrarEvento('Mantenimiento y ensamblaje de PC')">
+                    Participar
+                </button>
+
+            </div>
+
+
+            <div class="agenda-item">
+
+                <div class="day">
+                    <strong>VIE</strong>
+                    <span>05</span>
+                </div>
+
+                <div>
+                    <h3>Ofimática con Inteligencia Artificial</h3>
+                    <p>
+                        <i class="far fa-clock"></i>
+                        06:00 p.m. - 08:00 p.m.
+                    </p>
+                </div>
+
+                <button onclick="mostrarEvento('Ofimática con Inteligencia Artificial')">
+                    Participar
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         GALERÍA
+    ========================== -->
+
+    <section class="section" id="galeria">
+
+        <div class="section-title">
+
+            <span>Nuestras experiencias</span>
+
+            <h2>
+                Álbum de
+                <strong>capacitaciones</strong>
+            </h2>
+
+            <p>
+                Conoce algunas de las actividades realizadas
+                durante nuestras jornadas de formación.
+            </p>
+
+        </div>
+
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80"
+                    alt="Capacitación tecnológica">
+                <div class="gallery-caption">
+                    <h3>Conferencia tecnológica</h3>
+                    <p>Aprendizaje colaborativo</p>
+                </div>
+            </div>
+
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+                    alt="Estudiantes en capacitación">
+                <div class="gallery-caption">
+                    <h3>Trabajo en equipo</h3>
+                    <p>Participación de estudiantes</p>
+                </div>
+            </div>
+
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+                    alt="Conferencia para estudiantes">
+                <div class="gallery-caption">
+                    <h3>Conferencias</h3>
+                    <p>Intercambio de conocimientos</p>
+                </div>
+            </div>
+
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80"
+                    alt="Equipo de estudiantes">
+                <div class="gallery-caption">
+                    <h3>Aprendizaje colaborativo</h3>
+                    <p>Construyendo nuevas competencias</p>
+                </div>
+            </div>
+
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
+                    alt="Equipo trabajando">
+                <div class="gallery-caption">
+                    <h3>Proyectos tecnológicos</h3>
+                    <p>Innovación y creatividad</p>
+                </div>
+            </div>
+
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=900&q=80"
+                    alt="Evento educativo">
+                <div class="gallery-caption">
+                    <h3>Eventos educativos</h3>
+                    <p>Hasta 1,000 participantes</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         NOSOTROS
+    ========================== -->
+
+    <section class="about" id="nosotros">
+
+        <div class="about-content">
+
+            <span>¿Quiénes somos?</span>
+
+            <h2>
+                Formamos personas para
+                <strong>el mundo digital</strong>
+            </h2>
+
+            <p>
+                Somos una iniciativa educativa orientada al desarrollo
+                de competencias tecnológicas mediante capacitaciones,
+                talleres y conferencias especializadas.
+            </p>
+
+            <p>
+                Nuestro objetivo es acercar la tecnología a estudiantes,
+                docentes, emprendedores y profesionales mediante
+                experiencias prácticas, colaborativas e innovadoras.
+            </p>
+
+            <div class="features">
+
+                <div>
+                    <i class="fas fa-check-circle"></i>
+                    Formación práctica
+                </div>
+
+                <div>
+                    <i class="fas fa-check-circle"></i>
+                    Docentes especializados
+                </div>
+
+                <div>
+                    <i class="fas fa-check-circle"></i>
+                    Tecnología actualizada
+                </div>
+
+                <div>
+                    <i class="fas fa-check-circle"></i>
+                    Aprendizaje colaborativo
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80"
+                alt="Estudiantes participando en una capacitación">
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CONTACTO
+    ========================== -->
+
+    <section class="contact" id="contacto">
+
+        <div class="section-title">
+
+            <span>Contáctanos</span>
+
+            <h2>
+                ¿Quieres participar en nuestras
+                <strong>capacitaciones?</strong>
+            </h2>
+
+            <p>
+                Solicita información sobre próximas conferencias,
+                talleres y programas de capacitación.
+            </p>
+
+        </div>
+
+
+        <form id="contactForm">
+
+            <div class="form-group">
+
+                <input type="text"
+                    id="nombre"
+                    placeholder="Nombre completo"
+                    required>
+
+                <input type="email"
+                    id="email"
+                    placeholder="Correo electrónico"
+                    required>
+
+            </div>
+
+
+            <select id="curso" required>
+
+                <option value="">
+                    Selecciona una capacitación
+                </option>
+
+                <option>Inteligencia Artificial</option>
+                <option>Desarrollo Web</option>
+                <option>Redes Informáticas</option>
+                <option>Mantenimiento de PC</option>
+                <option>Ofimática</option>
+                <option>Ciberseguridad</option>
+
+            </select>
+
+
+            <textarea
+                id="mensaje"
+                rows="5"
+                placeholder="Escribe tu consulta..."
+                required></textarea>
+
+
+            <button type="submit" class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+                Enviar solicitud
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         PIE DE PÁGINA
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <div class="logo">
+                    <i class="fas fa-laptop-code"></i>
+                    Tech<span>Capacita</span>
+                </div>
+
+                <p>
+                    Educación, tecnología e innovación
+                    para construir nuevas oportunidades.
+                </p>
+
+            </div>
+
+
+            <div class="social">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="copyright">
+
+            © 2026 TechCapacita |
+            Todos los derechos reservados.
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script4.js"></script>
+
+</body>
+
+</html>

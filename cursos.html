@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Cursos de tecnología, mantenimiento de equipos de cómputo, ofimática con inteligencia artificial y redes.">
+
+    <meta name="keywords"
+        content="tecnología, mantenimiento de computadoras, ofimática, inteligencia artificial, redes">
+
+    <title>Cursos Tecnológicos | Formación Profesional</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="estilos4.css">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         ENCABEZADO
+    ====================================== -->
+
+    <header class="encabezado">
+
+        <div class="logo">
+            <i class="fa-solid fa-laptop-code"></i>
+            <span>TECNO<span>FORMACIÓN</span></span>
+        </div>
+
+        <button class="btn-menu" id="btnMenu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav id="menuPrincipal">
+            <a href="#inicio">Inicio</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#galeria">Galería</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================
+         SECCIÓN PRINCIPAL
+    ====================================== -->
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-contenido">
+
+                <span class="etiqueta">
+                    FORMACIÓN TECNOLÓGICA
+                </span>
+
+                <h1>
+                    Aprende tecnología,
+                    <strong>transforma tu futuro</strong>
+                </h1>
+
+                <p>
+                    Capacítate en tecnologías de la información,
+                    mantenimiento de equipos de cómputo,
+                    redes y herramientas de ofimática potenciadas
+                    con Inteligencia Artificial.
+                </p>
+
+                <div class="hero-botones">
+
+                    <a href="#cursos" class="btn btn-principal">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Ver cursos
+                    </a>
+
+                    <a href="#galeria" class="btn btn-secundario">
+                        <i class="fa-solid fa-images"></i>
+                        Ver galería
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-imagen">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                    alt="Estudiante utilizando una computadora">
+
+                <div class="tarjeta-flotante">
+                    <i class="fa-solid fa-certificate"></i>
+                    <div>
+                        <strong>Formación práctica</strong>
+                        <small>Aprende haciendo</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             ESTADÍSTICAS
+        ====================================== -->
+
+        <section class="estadisticas">
+
+            <div class="estadistica">
+                <i class="fa-solid fa-book-open"></i>
+                <strong>10+</strong>
+                <span>Cursos tecnológicos</span>
+            </div>
+
+            <div class="estadistica">
+                <i class="fa-solid fa-users"></i>
+                <strong>500+</strong>
+                <span>Estudiantes capacitados</span>
+            </div>
+
+            <div class="estadistica">
+                <i class="fa-solid fa-computer"></i>
+                <strong>100%</strong>
+                <span>Práctica aplicada</span>
+            </div>
+
+            <div class="estadistica">
+                <i class="fa-solid fa-award"></i>
+                <strong>Certificado</strong>
+                <span>Al finalizar</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CURSOS
+        ====================================== -->
+
+        <section class="seccion" id="cursos">
+
+            <div class="titulo-seccion">
+
+                <span>NUESTRA OFERTA ACADÉMICA</span>
+
+                <h2>
+                    Cursos de tecnología
+                </h2>
+
+                <p>
+                    Desarrolla conocimientos y habilidades
+                    para desenvolverte en el mundo tecnológico.
+                </p>
+
+            </div>
+
+
+            <div class="contenedor-cursos">
+
+                <!-- Curso 1 -->
+
+                <article class="curso">
+
+                    <div class="icono-curso tecnologia">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <span class="nivel">NIVEL BÁSICO - INTERMEDIO</span>
+
+                    <h3>
+                        Tecnologías de la Información
+                    </h3>
+
+                    <p>
+                        Aprende fundamentos de informática,
+                        sistemas operativos, internet, seguridad
+                        digital y herramientas tecnológicas.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Fundamentos de informática
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Sistemas operativos
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Internet y seguridad
+                        </li>
+                    </ul>
+
+                    <button class="btn-curso"
+                        onclick="mostrarCurso('Tecnologías de la Información')">
+                        Más información
+                    </button>
+
+                </article>
+
+
+                <!-- Curso 2 -->
+
+                <article class="curso">
+
+                    <div class="icono-curso mantenimiento">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+
+                    <span class="nivel">NIVEL BÁSICO - AVANZADO</span>
+
+                    <h3>
+                        Mantenimiento de Equipos
+                    </h3>
+
+                    <p>
+                        Aprende diagnóstico, mantenimiento preventivo,
+                        limpieza, reparación y optimización de
+                        computadoras.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Mantenimiento preventivo
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Diagnóstico de fallas
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Ensamblaje de PC
+                        </li>
+                    </ul>
+
+                    <button class="btn-curso"
+                        onclick="mostrarCurso('Mantenimiento de Equipos de Cómputo')">
+                        Más información
+                    </button>
+
+                </article>
+
+
+                <!-- Curso 3 -->
+
+                <article class="curso">
+
+                    <div class="icono-curso oficina">
+                        <i class="fa-solid fa-file-excel"></i>
+                    </div>
+
+                    <span class="nivel">NIVEL BÁSICO - AVANZADO</span>
+
+                    <h3>
+                        Ofimática con IA
+                    </h3>
+
+                    <p>
+                        Aprende Word, Excel, PowerPoint y herramientas
+                        de Inteligencia Artificial para aumentar
+                        tu productividad.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Word y documentos
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Excel y análisis de datos
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            IA para productividad
+                        </li>
+                    </ul>
+
+                    <button class="btn-curso"
+                        onclick="mostrarCurso('Ofimática con Inteligencia Artificial')">
+                        Más información
+                    </button>
+
+                </article>
+
+
+                <!-- Curso 4 -->
+
+                <article class="curso">
+
+                    <div class="icono-curso redes">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+
+                    <span class="nivel">NIVEL INTERMEDIO</span>
+
+                    <h3>
+                        Redes y Soporte Técnico
+                    </h3>
+
+                    <p>
+                        Aprende instalación, configuración y
+                        mantenimiento de redes informáticas.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Redes LAN
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Configuración de equipos
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            Soporte técnico
+                        </li>
+                    </ul>
+
+                    <button class="btn-curso"
+                        onclick="mostrarCurso('Redes y Soporte Técnico')">
+                        Más información
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             SERVICIOS
+        ====================================== -->
+
+        <section class="servicios" id="servicios">
+
+            <div class="titulo-seccion claro">
+
+                <span>NUESTROS SERVICIOS</span>
+
+                <h2>
+                    Soluciones tecnológicas
+                </h2>
+
+                <p>
+                    Complementamos nuestra formación con servicios
+                    profesionales de soporte tecnológico.
+                </p>
+
+            </div>
+
+
+            <div class="contenedor-servicios">
+
+                <div class="servicio">
+                    <i class="fa-solid fa-computer"></i>
+                    <h3>Mantenimiento</h3>
+                    <p>
+                        Mantenimiento preventivo y diagnóstico
+                        de equipos de cómputo.
+                    </p>
+                </div>
+
+                <div class="servicio">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <h3>Redes</h3>
+                    <p>
+                        Instalación y configuración de redes
+                        para hogares y organizaciones.
+                    </p>
+                </div>
+
+                <div class="servicio">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>Capacitación</h3>
+                    <p>
+                        Cursos prácticos orientados al desarrollo
+                        de competencias digitales.
+                    </p>
+                </div>
+
+                <div class="servicio">
+                    <i class="fa-solid fa-robot"></i>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>
+                        Aplicación de herramientas de IA para
+                        mejorar procesos y productividad.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             GALERÍA
+        ====================================== -->
+
+        <section class="seccion" id="galeria">
+
+            <div class="titulo-seccion">
+
+                <span>GALERÍA DE APRENDIZAJE</span>
+
+                <h2>
+                    Nuestro álbum tecnológico
+                </h2>
+
+                <p>
+                    Conoce algunas actividades relacionadas con
+                    nuestros cursos y talleres.
+                </p>
+
+            </div>
+
+
+            <div class="filtros-galeria">
+
+                <button class="filtro activo"
+                    data-categoria="todos">
+                    Todas
+                </button>
+
+                <button class="filtro"
+                    data-categoria="computacion">
+                    Computación
+                </button>
+
+                <button class="filtro"
+                    data-categoria="mantenimiento">
+                    Mantenimiento
+                </button>
+
+                <button class="filtro"
+                    data-categoria="ia">
+                    Inteligencia Artificial
+                </button>
+
+                <button class="filtro"
+                    data-categoria="redes">
+                    Redes
+                </button>
+
+            </div>
+
+
+            <div class="galeria" id="galeriaFotos">
+
+                <!-- Las imágenes serán generadas mediante JavaScript -->
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             NOSOTROS
+        ====================================== -->
+
+        <section class="nosotros" id="nosotros">
+
+            <div class="nosotros-imagen">
+
+                <img
+                    src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80"
+                    alt="Grupo de estudiantes en capacitación">
+
+            </div>
+
+            <div class="nosotros-contenido">
+
+                <span>¿QUIÉNES SOMOS?</span>
+
+                <h2>
+                    Formación para el mundo digital
+                </h2>
+
+                <p>
+                    Somos una propuesta educativa orientada a la
+                    formación tecnológica y al desarrollo de
+                    competencias digitales.
+                </p>
+
+                <p>
+                    Nuestro objetivo es brindar conocimientos
+                    prácticos que permitan a los estudiantes
+                    desenvolverse en áreas de tecnología,
+                    mantenimiento, redes, ofimática e
+                    Inteligencia Artificial.
+                </p>
+
+                <div class="lista-nosotros">
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Formación práctica
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Docentes especializados
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Tecnología actualizada
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Aprendizaje basado en proyectos
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTACTO
+        ====================================== -->
+
+        <section class="contacto" id="contacto">
+
+            <div class="titulo-seccion">
+
+                <span>CONTÁCTANOS</span>
+
+                <h2>
+                    ¿Quieres aprender tecnología?
+                </h2>
+
+                <p>
+                    Solicita información sobre nuestros cursos.
+                </p>
+
+            </div>
+
+            <div class="contacto-contenedor">
+
+                <div class="contacto-info">
+
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                        <strong>Teléfono</strong>
+                        <span>+51 999 999 999</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-envelope"></i>
+                        <strong>Correo</strong>
+                        <span>informes@tecnoformacion.com</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Ubicación</strong>
+                        <span>Lima, Perú</span>
+                    </div>
+
+                </div>
+
+
+                <form id="formularioContacto">
+
+                    <input type="text"
+                        id="nombre"
+                        placeholder="Nombre completo"
+                        required>
+
+                    <input type="email"
+                        id="correo"
+                        placeholder="Correo electrónico"
+                        required>
+
+                    <select id="curso">
+
+                        <option value="">
+                            Selecciona un curso
+                        </option>
+
+                        <option>
+                            Tecnologías de la Información
+                        </option>
+
+                        <option>
+                            Mantenimiento de Equipos
+                        </option>
+
+                        <option>
+                            Ofimática con IA
+                        </option>
+
+                        <option>
+                            Redes y Soporte Técnico
+                        </option>
+
+                    </select>
+
+                    <textarea
+                        id="mensaje"
+                        rows="5"
+                        placeholder="Escribe tu consulta..."
+                        required></textarea>
+
+                    <button type="submit"
+                        class="btn btn-principal">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Enviar consulta
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         MODAL DE IMAGEN
+    ====================================== -->
+
+    <div class="modal" id="modalImagen">
+
+        <button class="cerrar-modal" id="cerrarModal">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button class="flecha izquierda" id="imagenAnterior">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <img id="imagenModal" src="" alt="Imagen ampliada">
+
+        <button class="flecha derecha" id="imagenSiguiente">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="titulo-modal" id="tituloModal"></div>
+
+    </div>
+
+
+    <!-- =====================================
+         PIE DE PÁGINA
+    ====================================== -->
+
+    <footer>
+
+        <div class="footer-contenido">
+
+            <div class="footer-logo">
+                <i class="fa-solid fa-laptop-code"></i>
+                TECNOFORMACIÓN
+            </div>
+
+            <p>
+                Formación tecnológica para construir
+                nuevas oportunidades.
+            </p>
+
+            <div class="redes-sociales">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 TECNOFORMACIÓN | Todos los derechos reservados.
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script3.js"></script>
+
+</body>
+
+</html>

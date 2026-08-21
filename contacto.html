@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Formulario de contacto para solicitar servicios de soporte técnico, redes, mantenimiento y capacitación.">
+
+    <title>Formulario de Contacto | Soluciones Técnicas</title>
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="estilos6.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <div class="contenedor-header">
+
+            <div class="logo">
+                <span>💻</span>
+                <h1>Soluciones Técnicas</h1>
+            </div>
+
+            <p>Soporte técnico • Redes • Capacitación</p>
+
+        </div>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenedor">
+
+        <section class="contacto">
+
+            <!-- INFORMACIÓN -->
+            <div class="informacion">
+
+                <span class="icono-contacto">📩</span>
+
+                <h2>Contáctanos</h2>
+
+                <p>
+                    ¿Necesitas información sobre nuestros servicios?
+                    Completa el formulario y nos pondremos en contacto
+                    contigo.
+                </p>
+
+                <div class="dato">
+                    <span>📧</span>
+                    <div>
+                        <strong>Correo electrónico</strong>
+                        <p>aguerrerofacundo@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="dato">
+                    <span>🛠️</span>
+                    <div>
+                        <strong>Servicios profesionales</strong>
+                        <p>Soporte técnico y capacitación tecnológica.</p>
+                    </div>
+                </div>
+
+                <div class="dato">
+                    <span>⚡</span>
+                    <div>
+                        <strong>Atención</strong>
+                        <p>Respuesta rápida y personalizada.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- FORMULARIO -->
+            <div class="formulario-contenedor">
+
+                <h2>Formulario de contacto</h2>
+
+                <p class="subtitulo">
+                    Completa todos los campos para enviar tu solicitud.
+                </p>
+
+
+                <form id="formularioContacto">
+
+                    <!-- NOMBRES -->
+                    <div class="campo">
+
+                        <label for="nombres">
+                            Nombres *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombres"
+                            name="nombres"
+                            placeholder="Ingrese sus nombres"
+                            autocomplete="given-name"
+                            required>
+
+                    </div>
+
+
+                    <!-- APELLIDOS -->
+                    <div class="campo">
+
+                        <label for="apellidos">
+                            Apellidos *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="apellidos"
+                            name="apellidos"
+                            placeholder="Ingrese sus apellidos"
+                            autocomplete="family-name"
+                            required>
+
+                    </div>
+
+
+                    <!-- CORREO -->
+                    <div class="campo">
+
+                        <label for="correo">
+                            Correo electrónico *
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            placeholder="ejemplo@correo.com"
+                            autocomplete="email"
+                            required>
+
+                    </div>
+
+
+                    <!-- SERVICIO -->
+                    <div class="campo">
+
+                        <label for="servicio">
+                            Seleccione el servicio *
+                        </label>
+
+                        <select
+                            id="servicio"
+                            name="servicio"
+                            required>
+
+                            <option value="">
+                                -- Seleccione un servicio --
+                            </option>
+
+                            <option value="Mantenimiento preventivo de computadoras">
+                                1. Mantenimiento preventivo de computadoras
+                            </option>
+
+                            <option value="Mantenimiento correctivo de computadoras">
+                                2. Mantenimiento correctivo de computadoras
+                            </option>
+
+                            <option value="Reparación de laptops">
+                                3. Reparación de laptops
+                            </option>
+
+                            <option value="Reparación de computadoras">
+                                4. Reparación de computadoras
+                            </option>
+
+                            <option value="Ensamblaje de PCs">
+                                5. Ensamblaje de PCs
+                            </option>
+
+                            <option value="Instalación de sistemas operativos">
+                                6. Instalación de sistemas operativos
+                            </option>
+
+                            <option value="Instalación de programas">
+                                7. Instalación de programas
+                            </option>
+
+                            <option value="Formateo y optimización">
+                                8. Formateo y optimización
+                            </option>
+
+                            <option value="Recuperación de información">
+                                9. Recuperación de información
+                            </option>
+
+                            <option value="Configuración de redes">
+                                10. Configuración de redes
+                            </option>
+
+                            <option value="Instalación de redes LAN">
+                                11. Instalación de redes LAN
+                            </option>
+
+                            <option value="Configuración de Wi-Fi">
+                                12. Configuración de Wi-Fi
+                            </option>
+
+                            <option value="Instalación de cámaras de seguridad">
+                                13. Instalación de cámaras de seguridad
+                            </option>
+
+                            <option value="Soporte técnico remoto">
+                                14. Soporte técnico remoto
+                            </option>
+
+                            <option value="Soporte técnico presencial">
+                                15. Soporte técnico presencial
+                            </option>
+
+                            <option value="Capacitación en informática">
+                                16. Capacitación en informática
+                            </option>
+
+                            <option value="Capacitación en Microsoft Office">
+                                17. Capacitación en Microsoft Office
+                            </option>
+
+                            <option value="Capacitación en Inteligencia Artificial">
+                                18. Capacitación en Inteligencia Artificial
+                            </option>
+
+                            <option value="Capacitación en programación">
+                                19. Capacitación en programación
+                            </option>
+
+                            <option value="Asesoría tecnológica">
+                                20. Asesoría tecnológica
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- SUGERENCIAS -->
+                    <div class="campo">
+
+                        <label for="sugerencias">
+                            Sugerencias o mensaje *
+                        </label>
+
+                        <textarea
+                            id="sugerencias"
+                            name="sugerencias"
+                            rows="6"
+                            maxlength="1000"
+                            placeholder="Escriba aquí su consulta, sugerencia o detalle del servicio que necesita..."
+                            required></textarea>
+
+                        <div class="contador">
+                            <span id="contador">0</span>/1000 caracteres
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACEPTACIÓN -->
+                    <div class="aceptacion">
+
+                        <input
+                            type="checkbox"
+                            id="acepto"
+                            required>
+
+                        <label for="acepto">
+                            Confirmo que los datos ingresados son correctos.
+                        </label>
+
+                    </div>
+
+
+                    <!-- BOTONES -->
+                    <div class="botones">
+
+                        <button
+                            type="submit"
+                            class="btn-enviar">
+                            📧 Enviar formulario
+                        </button>
+
+                        <button
+                            type="reset"
+                            class="btn-limpiar">
+                            🗑️ Limpiar
+                        </button>
+
+                    </div>
+
+                    <!-- MENSAJE -->
+                    <div
+                        id="mensaje"
+                        class="mensaje"
+                        role="alert">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <div class="footer-contenido">
+
+            <h3>Soluciones Técnicas y Capacitación Profesional</h3>
+
+            <p>
+                Tecnología, innovación y conocimiento al servicio
+                de nuestros clientes.
+            </p>
+
+            <div class="redes">
+
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="WhatsApp">📱</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="YouTube">▶️</a>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script5.js"></script>
+
+</body>
+
+</html>

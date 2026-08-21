@@ -1,0 +1,473 @@
+/* =====================================================
+   CONFIGURACIÓN GENERAL
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+.encabezado {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8,
+        #2563eb
+    );
+
+    color: white;
+    padding: 35px 20px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.contenedor-header {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo span {
+    font-size: 42px;
+}
+
+.logo h1 {
+    font-size: 32px;
+}
+
+.contenedor-header p {
+    margin-top: 8px;
+    font-size: 17px;
+    opacity: 0.9;
+}
+
+
+/* =====================================================
+   CONTENEDOR PRINCIPAL
+===================================================== */
+
+.contenedor {
+    width: 92%;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+
+/* =====================================================
+   SECCIÓN CONTACTO
+===================================================== */
+
+.contacto {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 35px;
+
+    background: white;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+
+/* =====================================================
+   INFORMACIÓN
+===================================================== */
+
+.informacion {
+    background: linear-gradient(
+        160deg,
+        #0f172a,
+        #1e3a8a
+    );
+
+    color: white;
+
+    padding: 50px 35px;
+}
+
+.icono-contacto {
+    font-size: 55px;
+}
+
+.informacion h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.informacion > p {
+    color: #dbeafe;
+    margin-bottom: 35px;
+}
+
+.dato {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.dato span {
+    font-size: 25px;
+}
+
+.dato strong {
+    font-size: 16px;
+}
+
+.dato p {
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   FORMULARIO
+===================================================== */
+
+.formulario-contenedor {
+    padding: 45px;
+}
+
+.formulario-contenedor h2 {
+    font-size: 30px;
+    color: #0f172a;
+}
+
+.subtitulo {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================================
+   CAMPOS
+===================================================== */
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+
+    color: #334155;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    border: 2px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    font-family: inherit;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+.contador {
+    text-align: right;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    margin-top: 5px;
+}
+
+
+/* =====================================================
+   CHECKBOX
+===================================================== */
+
+.aceptacion {
+    display: flex;
+    gap: 10px;
+
+    align-items: flex-start;
+
+    margin: 20px 0;
+
+    font-size: 14px;
+
+    color: #475569;
+}
+
+.aceptacion input {
+    width: auto;
+
+    margin-top: 5px;
+}
+
+
+/* =====================================================
+   BOTONES
+===================================================== */
+
+.botones {
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+button {
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 14px 24px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn-enviar {
+    background: #2563eb;
+    color: white;
+
+    flex: 1;
+}
+
+.btn-enviar:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-2px);
+}
+
+.btn-limpiar {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.btn-limpiar:hover {
+    background: #cbd5e1;
+}
+
+
+/* =====================================================
+   MENSAJES
+===================================================== */
+
+.mensaje {
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 14px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+}
+
+.mensaje.exito {
+    display: block;
+
+    background: #dcfce7;
+
+    color: #166534;
+
+    border: 1px solid #86efac;
+}
+
+.mensaje.error {
+    display: block;
+
+    background: #fee2e2;
+
+    color: #991b1b;
+
+    border: 1px solid #fca5a5;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+    background: #0f172a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 35px 20px;
+
+    margin-top: 60px;
+}
+
+.footer-contenido {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.footer-contenido h3 {
+    margin-bottom: 8px;
+}
+
+.footer-contenido p {
+    color: #cbd5e1;
+}
+
+.redes {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    margin: 20px 0;
+}
+
+.redes a {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 45px;
+    height: 45px;
+
+    background: #1e293b;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    transition: 0.3s;
+}
+
+.redes a:hover {
+    transform: translateY(-4px);
+
+    background: #2563eb;
+}
+
+.copyright {
+    font-size: 13px;
+
+    border-top: 1px solid #334155;
+
+    padding-top: 20px;
+}
+
+
+/* =====================================================
+   DISEÑO RESPONSIVE
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .informacion {
+        padding: 35px 25px;
+    }
+
+    .formulario-contenedor {
+        padding: 30px 25px;
+    }
+
+    .logo h1 {
+        font-size: 25px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .contenedor {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .formulario-contenedor h2 {
+        font-size: 25px;
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    .btn-enviar {
+        flex: auto;
+    }
+
+    .informacion h2 {
+        font-size: 28px;
+    }
+}
